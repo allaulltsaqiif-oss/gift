@@ -3,7 +3,7 @@
  */
 window.GIFT_CONFIG = {
   // Nama default penerima (dapat diubah langsung atau via URL ?to=Nama)
-  defaultName: "Dara Asri Saimona Palach",
+  defaultName: "Dara Asri Palach Saimona",
 
   // Label kecil di atas nama
   dedicationLabel: "for",

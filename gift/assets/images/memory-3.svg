@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="night3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#220a14"/>
+      <stop offset="52%" stop-color="#531b2e"/>
+      <stop offset="100%" stop-color="#b96476"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="34%" r="36%">
+      <stop offset="0%" stop-color="#fff0d8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#f6a6b8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f6a6b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#night3)"/>
+  <circle cx="300" cy="205" r="220" fill="url(#moonGlow)"/>
+  <!-- Crescent moon -->
+  <path d="M320 132 A68 68 0 1 0 368 238 A54 54 0 1 1 320 132 Z" fill="#fff2db"/>
+  <!-- Stars -->
+  <g fill="#ffe8c6">
+    <circle cx="112" cy="118" r="2.6"/>
+    <circle cx="178" cy="215" r="1.8"/>
+    <circle cx="445" cy="112" r="2.4"/>
+    <circle cx="498" cy="222" r="2"/>
+    <circle cx="90" cy="285" r="1.6"/>
+    <circle cx="412" cy="310" r="2"/>
+    <circle cx="238" cy="96" r="1.7"/>
+    <circle cx="520" cy="138" r="1.5"/>
+  </g>
+  <path d="M140 165 L143 175 L153 178 L143 181 L140 191 L137 181 L127 178 L137 175 Z" fill="#fff5df" opacity="0.88"/>
+  <path d="M462 252 L464 260 L472 262 L464 264 L462 272 L460 264 L452 262 L460 260 Z" fill="#fff5df" opacity="0.82"/>
+  <!-- Soft horizon clouds -->
+  <path d="M0 440 Q120 390 250 430 T600 415 L600 600 L0 600 Z" fill="#3b1322" opacity="0.72"/>
+  <path d="M0 485 Q180 440 360 475 T600 460 L600 600 L0 600 Z" fill="#1e0810"/>
+  <!-- Sparkle reflection line -->
+  <g stroke="#ffe6c6" stroke-width="2" stroke-linecap="round" opacity="0.38">
+    <line x1="265" y1="496" x2="335" y2="496"/>
+    <line x1="280" y1="509" x2="320" y2="509"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#fdf6f0" opacity="0.82">Replace with your photo</text>
+</svg>

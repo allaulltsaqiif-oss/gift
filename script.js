@@ -34,7 +34,7 @@
   const defaultName =
     typeof rawDefault === "string" && rawDefault.trim() && rawDefault.trim() !== "undefined"
       ? rawDefault.trim()
-      : "Dara Asri Saimona Palach";
+      : "Dara Asri Palach Saimona ";
   const rawUrlName = (params.get("to") || "").trim();
   const urlName = rawUrlName === "undefined" || rawUrlName === "null" ? "" : rawUrlName;
   const initialName = urlName || defaultName;
